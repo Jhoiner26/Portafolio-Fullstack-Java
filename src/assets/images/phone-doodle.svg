@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 180" role="img" aria-labelledby="title">
+  <title id="title">Caricatura original de un celular</title>
+  <path d="m16 27 14-9 13 7 13-10 14 9 15-3 7 13 15 4-2 16 11 11-8 14 6 14-13 9 1 16-16 3-7 14-15-6-13 9-12-11-15 4-6-14-15-2-1-15-12-7 5-14-8-12 10-10-3-14 14-5Z" fill="#e33832" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M39 37h47c7 0 12 5 12 12v83c0 7-5 12-12 12H39c-7 0-12-5-12-12V49c0-7 5-12 12-12Z" fill="#f0f0ec" stroke="#111" stroke-width="6"/>
+  <path d="M43 48h39v61H43Z" fill="#d3d3cf" stroke="#111" stroke-width="3"/>
+  <circle cx="54" cy="70" r="4" fill="#111"/>
+  <circle cx="72" cy="70" r="4" fill="#111"/>
+  <path d="M53 84c6 7 14 7 20 0" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="62" cy="126" r="4" fill="#e33832"/>
+  <path d="m27 74-13-9m14 22-15 1m83 3 14-7m-13 18 14 6m-50 47-5 10m18-10 6 10" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+</svg>

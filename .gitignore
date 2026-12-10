@@ -1,0 +1,25 @@
+# Archivos del sistema y del editor
+.DS_Store
+.DS_Store?
+._*
+__MACOSX/
+Thumbs.db
+ehthumbs.db
+
+# Carpetas y archivos temporales / logs
+*.log
+*.tmp
+*.temp
+.cache/
+dist/
+build/
+
+# Entornos y dependencias
+node_modules/
+.env
+.env.*
+!.env.example
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
